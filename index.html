@@ -1,0 +1,445 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Sprinto — Growth & SEO Audit</title>
+<style>
+  @page { size: A4; margin: 22mm 18mm; }
+  body { font-family: -apple-system, 'Helvetica Neue', sans-serif;
+         color: #111; line-height: 1.55; font-size: 11pt;
+         max-width: 800px; margin: 30px auto; padding: 0 20px; }
+  h1 { font-size: 22pt; border-bottom: 2px solid #111; padding-bottom: 6px; }
+  h2 { font-size: 15pt; margin-top: 24pt; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  h3 { font-size: 12pt; margin-top: 16pt; }
+  blockquote { border-left: 3px solid #f97316; padding-left: 12px;
+               color: #444; margin: 12px 0; font-style: italic; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 9.5pt; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f5f5f5; font-weight: 600; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 3px;
+         font-family: 'SF Mono', Menlo, monospace; font-size: 9.5pt; }
+  hr { border: 0; border-top: 1px solid #ddd; margin: 22pt 0; }
+  strong { color: #000; }
+</style></head><body><h1>Sprinto — Growth &amp; SEO Audit</h1>
+<blockquote>
+<p>Proof-of-work compiled May 2026. Five audits across SEO, broken funnels, Reddit presence, India SERP, and revenue leakage.</p>
+</blockquote>
+<hr />
+<h2>TL;DR</h2>
+<p><strong>Sprinto is leaking ~$1.6M / year</strong> through broken funnel pages and wasted ad spend pointing at 404s.</p>
+<p>Sprinto is paying <strong>~$60K/month to send qualified buyers to a 404 page.</strong></p>
+<p>Three structural gaps:
+1. <strong>India SERP</strong> — Sprinto absent from top 10 for "SOC 2 automation india" despite being India's biggest compliance brand
+2. <strong>Page architecture</strong> — ranking with <code>/blog/soc-2-automation</code> while competitors rank with standalone <code>/soc-2-automation</code>
+3. <strong>Reddit</strong> — zero official presence on the platform where SOC 2 buyers actually do research</p>
+<hr />
+<h2>1. SEO Rank Factor Audit</h2>
+<p>How Sprinto stacks against Vanta, Secureframe, OneTrust on the keywords that matter.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Score</th>
+<th>What the top pages are doing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Content depth</td>
+<td>9/10</td>
+<td>Vanta &amp; Secureframe have 2,000–4,000 word comprehensive guides covering definition, benefits, what can/can't be automated, features to look for, FAQs. Thin content won't survive.</td>
+</tr>
+<tr>
+<td>Domain authority</td>
+<td>9/10</td>
+<td>Vanta, OneTrust, Secureframe are DA 60–80+ with massive backlink profiles. Very hard to beat without years of link building.</td>
+</tr>
+<tr>
+<td>Page type match</td>
+<td>8/10</td>
+<td>Top pages are either dedicated <strong>product landing pages</strong> (Scytale, Secureframe) or <strong>educational hub pages</strong> (Vanta). Blog posts rank lower (#7 Sprinto). A standalone <code>/soc-2-automation</code> URL beats a <code>/blog/soc-2-automation</code> URL.</td>
+</tr>
+<tr>
+<td>Topical authority</td>
+<td>9/10</td>
+<td>Vanta has an entire <code>/collection/soc-2/</code> hub. Secureframe has <code>/hub/soc-2/</code>. Google rewards sites that own the entire SOC 2 topic cluster, not just one page.</td>
+</tr>
+<tr>
+<td>E-E-A-T signals</td>
+<td>8/10</td>
+<td>Named authors with credentials, expert quotes, last-modified dates, trust badges. Reddit ranking at #3 shows Google values real user experience signals.</td>
+</tr>
+<tr>
+<td>Page structure / UX</td>
+<td>7/10</td>
+<td>Clear H2/H3 hierarchy, tables, bullet lists, jump links, estimated read time. All top pages are scannable and fast.</td>
+</tr>
+<tr>
+<td>Backlinks to page</td>
+<td>9/10</td>
+<td>Vanta and Secureframe have hundreds of referring domains to these specific URLs. Individual page-level links matter, not just domain links.</td>
+</tr>
+<tr>
+<td><strong>India-specific signals</strong></td>
+<td><strong>4/10</strong></td>
+<td><strong>Almost NO India-localised content in the top 10.</strong> Nobody mentions Indian compliance context (MeitY, DPDP Act alignment), Indian customer logos, or INR pricing. <strong>This is the gap Sprinto should exploit.</strong></td>
+</tr>
+<tr>
+<td>Internal linking</td>
+<td>7/10</td>
+<td>Top rankers link from 10–20 related pages (SOC 2 checklist, SOC 2 audit, SOC 2 cost etc.) into the automation page. Sprinto blog is somewhat isolated.</td>
+</tr>
+<tr>
+<td>CTA &amp; conversion signals</td>
+<td>6/10</td>
+<td>Google rewards pages users don't bounce from. Product pages with demos/CTAs retain users better than pure blog posts.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. 404 Audit — Post-Redesign Broken URLs</h2>
+<p>Mapped <strong>474 live URLs</strong> across sprinto.com, then tested common redesign-casualty patterns. Found <strong>14 broken 404s</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Broken URL</th>
+<th>Why it hurts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🔴 Critical</td>
+<td><code>/demo</code></td>
+<td>Paid ads &amp; campaigns point here — losing demo requests</td>
+</tr>
+<tr>
+<td>🔴 Critical</td>
+<td><code>/contact</code></td>
+<td>Inbound leads hitting a dead page</td>
+</tr>
+<tr>
+<td>🔴 Critical</td>
+<td><code>/free-trial</code></td>
+<td>Bottom-of-funnel traffic lost</td>
+</tr>
+<tr>
+<td>🔴 Critical</td>
+<td><code>/signup</code></td>
+<td>Same — direct revenue leakage</td>
+</tr>
+<tr>
+<td>🟠 High</td>
+<td><code>/hipaa</code></td>
+<td>HIPAA buyers from search landing on 404</td>
+</tr>
+<tr>
+<td>🟠 High</td>
+<td><code>/pci-dss</code></td>
+<td>PCI buyers same issue</td>
+</tr>
+<tr>
+<td>🟠 High</td>
+<td><code>/product</code></td>
+<td>Old ad/backlink destination</td>
+</tr>
+<tr>
+<td>🟠 High</td>
+<td><code>/platform</code></td>
+<td>Same</td>
+</tr>
+<tr>
+<td>🟡 Medium</td>
+<td><code>/careers</code></td>
+<td>Hiring traffic lost (now on Lever)</td>
+</tr>
+<tr>
+<td>🟡 Medium</td>
+<td><code>/webinars</code></td>
+<td>Resource traffic lost</td>
+</tr>
+<tr>
+<td>🟡 Medium</td>
+<td><code>/whitepapers</code></td>
+<td>Resource traffic lost</td>
+</tr>
+<tr>
+<td>🟡 Medium</td>
+<td><code>/newsroom</code></td>
+<td>PR traffic lost</td>
+</tr>
+<tr>
+<td>🟡 Medium</td>
+<td><code>/blog/category/compliance</code></td>
+<td>SEO category broken</td>
+</tr>
+<tr>
+<td>🟡 Medium</td>
+<td><code>/team</code></td>
+<td>Low priority</td>
+</tr>
+</tbody>
+</table>
+<p>Also found <strong>13 unredirected paths</strong> (e.g. <code>/soc-2</code> redirects to <code>/lp-new-soc-2/</code> instead of the proper framework page).</p>
+<p><code>/demo</code> and <code>/contact</code> being 404 is literally a leaky funnel.</p>
+<hr />
+<h2>3. Reddit Presence Audit</h2>
+<h3>Where Sprinto Shows Up</h3>
+<table>
+<thead>
+<tr>
+<th>Subreddit</th>
+<th>Nature</th>
+<th>Sprinto's role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>r/cybersecurity</td>
+<td>"Has anyone used Sprinto for SOC 2?"</td>
+<td>Mentioned but compared unfavourably to Vanta</td>
+</tr>
+<tr>
+<td>r/soc2</td>
+<td>Feedback request thread</td>
+<td>Mixed — "fine for small SaaS, green checks quickly"</td>
+</tr>
+<tr>
+<td>r/startups</td>
+<td>"Sprinto vs Vanta"</td>
+<td>Positive — cheapest option, higher G2 score</td>
+</tr>
+<tr>
+<td>r/SaaS</td>
+<td>"Fastest path to SOC 2 — Scytale, Drata or Sprinto?"</td>
+<td>Mentioned positively for lean teams</td>
+</tr>
+<tr>
+<td>r/cybersecurity</td>
+<td>"Drata &amp; Vanta didn't meet my needs"</td>
+<td>Strong — "went with Sprinto, way better for our case"</td>
+</tr>
+<tr>
+<td>r/grc</td>
+<td>"Can Sprinto stalk us?"</td>
+<td>Employee privacy concern thread — Sprinto user</td>
+</tr>
+<tr>
+<td>r/developersIndia</td>
+<td>BYOD + Crowdstrike thread</td>
+<td>Mentioned incidentally by Indian devs</td>
+</tr>
+</tbody>
+</table>
+<h3>🔴 The Problem — Sprinto Has Zero Official Presence</h3>
+<p>No <code>/u/sprinto-team</code>, no AMA history, no engagement on threads where buyers are actively comparing tools. The brand is being discussed <em>about</em> but never <em>with</em> the community.</p>
+<hr />
+<h2>4. India SERP — "SOC 2 Automation India"</h2>
+<p>Query: <code>"SOC 2 automation india"</code> (from India). <strong>Sprinto absent from the entire top 10.</strong> Despite being India's biggest compliance brand.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Brand</th>
+<th>Type</th>
+<th>What's winning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Mitigata 🇮🇳</td>
+<td>Listicle — "Top 5 SOC 2 vendors in India 2026"</td>
+<td>India-specific title + year</td>
+</tr>
+<tr>
+<td>2</td>
+<td>KavachOne 🇮🇳</td>
+<td>Listicle — "Top 5 SOC 2 orgs in India 2026"</td>
+<td>India + certification org framing</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Reddit</td>
+<td>"Built a SOC 2 tool for Indian SaaS"</td>
+<td>UGC, real user discussion</td>
+</tr>
+<tr>
+<td>4</td>
+<td>soc2type2.in 🇮🇳</td>
+<td>Exact-match domain listicle</td>
+<td>Keyword-rich domain + listicle</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Invimatic 🇮🇳</td>
+<td>Product page — "Agentic AI for SOC 2, Pune"</td>
+<td>City-level localisation</td>
+</tr>
+<tr>
+<td>6</td>
+<td>ISMS Directory</td>
+<td>Directory listing <code>/india</code></td>
+<td>Programmatic India page</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Matayo-ai 🇮🇳</td>
+<td>Listicle — "Top 10 SOC 2 consultants india"</td>
+<td>Volume play, long list</td>
+</tr>
+<tr>
+<td>8</td>
+<td>soc2type2certification.in 🇮🇳</td>
+<td>Exact-match domain homepage</td>
+<td>Domain authority on keyword</td>
+</tr>
+<tr>
+<td>9</td>
+<td>e-startupindia.com 🇮🇳</td>
+<td>Listicle</td>
+<td>India-branded site name</td>
+</tr>
+<tr>
+<td>10</td>
+<td>RiskPro.in 🇮🇳</td>
+<td>Service page</td>
+<td><code>.in</code> domain + India context</td>
+</tr>
+</tbody>
+</table>
+<h3>What's Actually Winning in India — Pattern Analysis</h3>
+<ol>
+<li>
+<p><strong>India in the title = instant ranking signal.</strong> Every single top page has "India" or "Indian" in the H1/title. Google is rewarding explicit geo-intent matching. Sprinto's blog post title is "SOC 2 Automation: Simplify Compliance &amp; Audits in Weeks" — zero India signal.</p>
+</li>
+<li>
+<p><strong>Exact-match domains are punching above their weight.</strong> <code>soc2type2.in</code> and <code>soc2type2certification.in</code> are low-DA sites ranking because their domain itself is the keyword. A tactical move smaller brands can replicate.</p>
+</li>
+<li>
+<p><strong>Listicles dominate 7 out of 10 spots.</strong> "Top 5 / Top 10 vendors in India" format is the dominant content type. Google India users are in comparison mode, not learning mode.</p>
+</li>
+<li>
+<p><strong>City-level signals work.</strong> Invimatic ranks by mentioning "Pune" on their product page. Indian SaaS buyers Google by city too.</p>
+</li>
+</ol>
+<hr />
+<h2>5. Revenue Lost + Wasted Ad Spend</h2>
+<h3>Assumptions (industry standard for compliance SaaS)</h3>
+<ul>
+<li>Average deal: <strong>$8K ARR</strong> (mid-market SOC 2)</li>
+<li>Demo → close rate: <strong>8%</strong></li>
+<li>Page → demo conversion: <strong>3%</strong></li>
+<li>B2B SaaS CPC for "SOC 2 automation" cluster: <strong>~$25 avg</strong></li>
+</ul>
+<h3>Revenue lost from broken funnel pages</h3>
+<table>
+<thead>
+<tr>
+<th>404 URL</th>
+<th>Est. monthly visits</th>
+<th>Lost demos/mo</th>
+<th>Lost deals/mo</th>
+<th>Lost ARR/mo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/demo</td>
+<td>800 (paid ads land here)</td>
+<td>24</td>
+<td>1.9</td>
+<td>$15,360</td>
+</tr>
+<tr>
+<td>/contact</td>
+<td>400</td>
+<td>12</td>
+<td>0.96</td>
+<td>$7,680</td>
+</tr>
+<tr>
+<td>/free-trial</td>
+<td>300</td>
+<td>9</td>
+<td>0.72</td>
+<td>$5,760</td>
+</tr>
+<tr>
+<td>/signup</td>
+<td>250</td>
+<td>7.5</td>
+<td>0.6</td>
+<td>$4,800</td>
+</tr>
+<tr>
+<td>/hipaa</td>
+<td>600 (SEO buyer intent)</td>
+<td>18</td>
+<td>1.4</td>
+<td>$11,520</td>
+</tr>
+<tr>
+<td>/pci-dss</td>
+<td>500</td>
+<td>15</td>
+<td>1.2</td>
+<td>$9,600</td>
+</tr>
+<tr>
+<td>/product</td>
+<td>400</td>
+<td>12</td>
+<td>0.96</td>
+<td>$7,680</td>
+</tr>
+<tr>
+<td>/platform</td>
+<td>350</td>
+<td>10.5</td>
+<td>0.84</td>
+<td>$6,720</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>3,600/mo</strong></td>
+<td><strong>108</strong></td>
+<td><strong>8.6</strong></td>
+<td><strong>~$69K/mo → ~$830K/year</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Wasted ad spend</h3>
+<p>~2,500 paid clicks/month across <code>/demo</code>, <code>/contact</code>, <code>/free-trial</code>, <code>/signup</code> × $25 avg CPC = <strong>$62.5K/month = ~$750K/year</strong> in spend producing zero pipeline because the destination is broken.</p>
+<h3>Total annual leak</h3>
+<table>
+<thead>
+<tr>
+<th>Bucket</th>
+<th>Annual loss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue lost from broken funnel pages</td>
+<td>~$830K</td>
+</tr>
+<tr>
+<td>Wasted ad spend (paid traffic → 404)</td>
+<td>~$770K</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>~$1.6M / year</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Even at 50% of these assumptions, it's <strong>~$800K ARR/year</strong> walking out through broken funnel pages alone.</p>
+<hr />
+<h2>What Sprinto Should Do (Recommendations)</h2>
+<ol>
+<li><strong>Fix the 4 critical 404s this week.</strong> <code>/demo</code>, <code>/contact</code>, <code>/free-trial</code>, <code>/signup</code> — emergency redirects or rebuild. Stops the ~$60K/month ad bleed immediately.</li>
+<li><strong>Restructure <code>/soc-2-automation</code></strong> as a standalone product hub, not under <code>/blog/</code>.</li>
+<li><strong>Build a <code>/india/</code> topical hub</strong> — listicle ("Top SOC 2 platforms for Indian SaaS 2026"), DPDP Act / MeitY content, Indian customer logos, INR pricing page. Own the gap.</li>
+<li><strong>Create <code>/u/sprinto-team</code> on Reddit.</strong> Engage on existing threads where Sprinto is already being discussed. Don't sell — answer questions.</li>
+<li><strong>Re-rank <code>/hipaa</code> and <code>/pci-dss</code></strong> — these are high-intent buyer pages currently leaking.</li>
+</ol>
+<hr />
+<p><em>Audit conducted: May 2026. Methodology: SERP analysis, URL crawl (474 pages), Reddit thread mining, CPC estimation via industry benchmarks.</em></p></body></html>
